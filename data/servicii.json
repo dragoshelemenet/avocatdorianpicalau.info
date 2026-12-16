@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "<strong>Drept Civil</strong>",
+    "description": "Avocatul <strong>Pîcălău Dorian</strong> oferă servicii complete de <em>consultanță</em> și <em>reprezentare</em> în toate aspectele dreptului civil, incluzând <strong>redactarea</strong>, <strong>analiza</strong> și <strong>negocierea contractelor</strong>, soluționarea litigiilor civile și protejarea drepturilor clienților în instanță.<br><br>Cu o <em>abordare strategică</em> și <em>personalizată</em>, avocatul asistă clienții în cazuri de revendicare a proprietății, răspundere civilă delictuală, executarea obligațiilor contractuale și alte situații care implică aplicarea normelor de drept civil.<br><br>Fie că este vorba despre litigii complexe sau despre simple consultanțe, avocatul își propune să ofere <strong>soluții eficiente</strong>, protejând <em>interesele</em> și <em>drepturile</em> clienților în conformitate cu legislația în vigoare.",
+    "icon": "https://avocatdorianpicalau.info/attachments/scales.png"
+  },
+  {
+    "id": "2",
+    "title": "<strong>Drept Penal</strong>",
+    "description": "Avocatul <strong>Pîcălău Dorian</strong> asigură <em>apărarea</em> clienților în cauze penale, oferind <strong>reprezentare juridică calificată</strong> pe parcursul întregului proces penal.<br><br>Serviciile includ <em>consiliere</em> în cazul infracțiunilor economice, fraude, violență, infracțiuni de corupție sau alte fapte penale, <strong>pregătirea strategiei de apărare</strong> și reprezentarea în instanță.<br><br>Cu o <em>abordare empatică</em> și <em>dedicată</em>, avocatul ajută clienții să înțeleagă implicațiile legale ale cazurilor lor, asigurând respectarea drepturilor fundamentale și obținerea celei mai bune soluții posibile.<br><br>De asemenea, oferă <strong>consultanță</strong> pentru prevenirea situațiilor de risc penal și reducerea consecințelor juridice.",
+    "icon": "https://avocatdorianpicalau.info/attachments/police-badge.png"
+  },
+  {
+    "id": "3",
+    "title": "<strong>Drept Familial</strong>",
+    "description": "Avocatul <strong>Pîcălău Dorian</strong> oferă <em>sprijin juridic complet</em> în toate problemele de drept familial, inclusiv <strong>divorțuri</strong>, <strong>stabilirea custodiei copiilor</strong>, <strong>partajul bunurilor</strong> și redactarea acordurilor prenupțiale.<br><br>Cu o <em>înțelegere profundă</em> a sensibilităților implicate în astfel de cazuri, avocatul ajută clienții să navigheze prin procesele legale complexe, păstrându-le <em>interesele</em> și <em>drepturile</em> în prim-plan.<br><br>De asemenea, oferă <strong>consiliere</strong> în cazurile de adopții, stabilirea pensiei alimentare sau modificarea măsurilor stabilite prin hotărâri judecătorești.<br><br>Scopul este de a găsi <strong>soluții echitabile</strong> și <strong>durabile</strong>, reducând pe cât posibil <em>stresul</em> și impactul <em>emoțional</em> asupra clienților.",
+    "icon": "https://avocatdorianpicalau.info/attachments/family.png"
+  },
+  {
+    "id": "4",
+    "title": "<strong>Drept Societar și Comercial</strong>",
+    "description": "Avocatul <strong>Pîcălău Dorian</strong> sprijină <em>antreprenorii</em> și <em>companiile</em> în toate aspectele legale legate de dreptul societar și comercial.<br><br>Serviciile includ <strong>redactarea</strong>, <strong>analiza</strong> și <strong>negocierea contractelor comerciale</strong>, asistență în fuziuni, divizări și achiziții, precum și soluționarea disputelor comerciale.<br><br>De asemenea, oferă <strong>consultanță juridică specializată</strong> în înființarea și administrarea societăților, conformitatea cu legislația fiscală și comercială, protejarea drepturilor comerciale și asistență în fața autorităților competente.<br><br>Cu o <em>abordare personalizată</em>, avocatul ajută clienții să-și atingă <strong>obiectivele de afaceri</strong>, asigurându-se că activitățile acestora respectă toate cerințele legale.",
+    "icon": "https://avocatdorianpicalau.info/attachments/briefcase.png"
+  }
+]

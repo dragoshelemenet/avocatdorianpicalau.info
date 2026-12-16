@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "<strong>Labor Law</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> provides <em>consultation</em> and <em>comprehensive representation</em> in all aspects of labor law, including <strong>drafting</strong> and <strong>negotiating employment contracts</strong>, <em>resolving workplace conflicts</em>, and assistance with <strong>disciplinary procedures</strong> or disputes between employees and employers.<br><br>Additionally, he offers support in cases of <strong>wrongful termination</strong>, <em>discrimination</em>, <em>workplace harassment</em>, and the <strong>implementation of internal policies</strong> to ensure compliance with labor laws. With <em>vast experience</em>, the lawyer ensures that <strong>the parties' rights</strong> are protected before <em>courts</em> or relevant authorities.",
+    "icon": "https://avocatdorianpicalau.info/attachments/work.png"
+  },
+  {
+    "id": 2,
+    "title": "<strong>Customs and Tax Law</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> offers <em>comprehensive services</em> for <strong>consultation</strong> and <strong>representation</strong> in customs and tax law, including assisting clients with <em>tax optimization</em>, <strong>challenging tax authority decisions</strong>, and <em>resolving tax disputes</em>.<br><br>His expertise covers all aspects of <strong>taxes</strong>, including VAT, corporate tax, audits, tax refunds, and other fiscal matters.<br><br>In customs law, the lawyer provides support in cases involving <em>tariff classification</em>, <em>customs valuation</em>, and <strong>disputes arising from imports</strong> or exports.",
+    "icon": "https://avocatdorianpicalau.info/attachments/receipt.png"
+  },
+  {
+    "id": 3,
+    "title": "<strong>Real Estate</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> supports clients in all aspects of <em>real estate transactions</em>, including <strong>property acquisitions</strong> and <strong>sales</strong>, <strong>rentals</strong>, <em>negotiating</em> and <strong>drafting contracts</strong>, and <em>resolving real estate disputes</em>.<br><br>With a <em>deep understanding</em> of real estate law, he provides <strong>assistance</strong> in risk assessment for transactions, obtaining necessary permits, and addressing legal issues related to <strong>residential, commercial, or industrial properties</strong>.",
+    "icon": "https://avocatdorianpicalau.info/attachments/home.png"
+  },
+  {
+    "id": 4,
+    "title": "<strong>Administrative Law</strong>",
+    "description": "With <em>vast experience</em> in dealing with public authorities, lawyer <strong>Pîcălău Dorian</strong> provides <strong>consultation</strong> and <strong>representation</strong> for clients interacting with administrative institutions.<br><br>From <strong>obtaining permits</strong>, <em>licenses</em>, and other official documents to <em>challenging administrative decisions</em> or <em>resolving disputes</em> with authorities, the lawyer ensures a <strong>rigorous</strong> and <em>strategic approach</em>.<br><br>He also supports clients in <strong>ensuring compliance</strong> with administrative laws and <em>protecting their rights</em> before competent bodies.",
+    "icon": "https://avocatdorianpicalau.info/attachments/administration.png"
+  },
+  {
+    "id": 5,
+    "title": "<strong>European Court of Human Rights (ECHR)</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> provides <em>professional representation</em> before the European Court of Human Rights (<strong>ECHR</strong>), assisting clients in <strong>defending their fundamental rights</strong>.<br><br>Services include <em>case evaluation</em>, <strong>drafting</strong> and <strong>submitting applications</strong> to the ECHR, and following the process until a favorable resolution is obtained.<br><br>With a <em>deep understanding</em> of the Court's jurisprudence and an <strong>empathetic approach</strong> to clients' issues, the lawyer commits to ensuring the highest level of professionalism and positive outcomes in cases of <strong>human rights violations</strong>.",
+    "icon": "https://avocatdorianpicalau.info/attachments/europe.png"
+  },
+  {
+    "id": 6,
+    "title": "<strong>Consumer Law</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> provides <em>comprehensive legal assistance</em> in <strong>protecting consumer rights</strong>.<br><br>He assists clients with <em>drafting</em> and <strong>submitting complaints</strong>, <em>mediating disputes</em> with merchants, and <strong>representing clients in court</strong> for <em>commercial litigation</em>.<br><br>With a <strong>dedicated approach</strong>, the lawyer ensures <strong>consumer rights</strong> are respected according to national and European legislation, protecting clients' interests against <em>abuses</em> or <em>unfair commercial practices</em>.",
+    "icon": "https://avocatdorianpicalau.info/attachments/strike.png"
+  },
+  {
+    "id": 7,
+    "title": "<strong>Intellectual Property</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> offers <em>consultation</em> and <strong>representation</strong> in all matters related to <strong>intellectual property rights</strong>, including <em>copyright</em>, <strong>trademarks</strong>, <strong>patents</strong>, and <em>industrial design</em>.<br><br>He also supports clients in the <strong>registration</strong>, <em>protection</em>, and <strong>exploitation</strong> of their intellectual property rights, as well as in <strong>dispute resolution</strong> in this field.<br><br>With a <em>comprehensive knowledge</em> of national and international law, the lawyer helps clients protect their creations and avoid <strong>infringements</strong>.",
+    "icon": "https://avocatdorianpicalau.info/attachments/creativity.png"
+  },
+  {
+    "id": 8,
+    "title": "<strong>Arbitration and Mediation</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> provides <em>services</em> for <strong>alternative dispute resolution</strong> through <strong>arbitration</strong> and <em>mediation</em>.<br><br>These efficient methods allow parties to <strong>resolve conflicts</strong> in a <em>quick</em>, <em>confidential</em>, and <strong>cost-effective</strong> manner compared to traditional litigation.<br><br>The lawyer supports clients throughout the entire process, ensuring <strong>their interests</strong> are respected and achieving <strong>fair</strong> and <strong>lasting solutions</strong>.",
+    "icon": "https://avocatdorianpicalau.info/attachments/lawyer.png"
+  }
+]

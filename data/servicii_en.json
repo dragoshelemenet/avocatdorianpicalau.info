@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "<strong>Civil Law</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> provides complete <em>consultation</em> and <em>representation</em> services in all aspects of civil law, including <strong>drafting</strong>, <strong>analyzing</strong>, and <strong>negotiating contracts</strong>, resolving civil disputes, and protecting clients' rights in court.<br><br>With a <em>strategic</em> and <em>personalized approach</em>, the lawyer assists clients in cases involving property claims, tort liability, contract enforcement, and other situations requiring the application of civil law.<br><br>Whether dealing with complex disputes or simple consultations, the lawyer aims to provide <strong>efficient solutions</strong>, protecting the <em>interests</em> and <em>rights</em> of clients in accordance with the applicable laws.",
+    "icon": "https://avocatdorianpicalau.info/attachments/scales.png"
+  },
+  {
+    "id": "2",
+    "title": "<strong>Criminal Law</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> ensures <em>defense</em> for clients in criminal cases, offering <strong>qualified legal representation</strong> throughout the entire criminal process.<br><br>Services include <em>advice</em> on economic crimes, fraud, violence, corruption offenses, or other criminal acts, <strong>developing a defense strategy</strong>, and court representation.<br><br>With an <em>empathetic</em> and <em>dedicated approach</em>, the lawyer helps clients understand the legal implications of their cases, ensuring respect for fundamental rights and achieving the best possible outcomes.<br><br>Additionally, the lawyer provides <strong>consultation</strong> for preventing criminal risks and reducing legal consequences.",
+    "icon": "https://avocatdorianpicalau.info/attachments/police-badge.png"
+  },
+  {
+    "id": "3",
+    "title": "<strong>Family Law</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> provides <em>comprehensive legal support</em> for all family law matters, including <strong>divorces</strong>, <strong>child custody arrangements</strong>, <strong>asset division</strong>, and drafting prenuptial agreements.<br><br>With a <em>deep understanding</em> of the sensitivities involved in such cases, the lawyer helps clients navigate complex legal processes, keeping their <em>interests</em> and <em>rights</em> at the forefront.<br><br>Additionally, the lawyer offers <strong>advice</strong> on adoption cases, alimony determination, or modifying measures established by court decisions.<br><br>The goal is to find <strong>fair</strong> and <strong>lasting solutions</strong>, minimizing <em>stress</em> and the <em>emotional impact</em> on clients.",
+    "icon": "https://avocatdorianpicalau.info/attachments/family.png"
+  },
+  {
+    "id": "4",
+    "title": "<strong>Corporate and Commercial Law</strong>",
+    "description": "Lawyer <strong>Pîcălău Dorian</strong> supports <em>entrepreneurs</em> and <em>companies</em> in all legal aspects related to corporate and commercial law.<br><br>Services include <strong>drafting</strong>, <strong>analyzing</strong>, and <strong>negotiating commercial contracts</strong>, assistance with mergers, splits, and acquisitions, as well as resolving commercial disputes.<br><br>The lawyer also provides <strong>specialized legal advice</strong> for company formation and management, compliance with tax and commercial regulations, protection of commercial rights, and assistance before competent authorities.<br><br>With a <em>personalized approach</em>, the lawyer helps clients achieve their <strong>business objectives</strong>, ensuring their activities comply with all legal requirements.",
+    "icon": "https://avocatdorianpicalau.info/attachments/briefcase.png"
+  }
+]
