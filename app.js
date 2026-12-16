@@ -177,4 +177,127 @@
   }
 
   loadTestimonials();
+
+  // =========================================================================
+  // GDPR Cookie Consent Banner (RO / EN / RU)
+  // =========================================================================
+  const CONSENT_KEY = 'dp_cookie_consent_v1';
+  const COOKIE_COPY = {
+    ro: {
+      text: 'Acest site folosește cookie-uri esențiale pentru funcționare corectă și opționale pentru îmbunătățirea experienței. Puteți alege ce acceptați.',
+      accept: 'Acceptă',
+      essential: 'Doar Esențiale'
+    },
+    en: {
+      text: 'This website uses essential cookies for proper operation and optional cookies to improve your experience. You can choose your preference.',
+      accept: 'Accept',
+      essential: 'Essential Only'
+    },
+    ru: {
+      text: 'Этот сайт использует необходимые файлы cookie для корректной работы и дополнительные для улучшения удобства. Вы можете выбрать настройки.',
+      accept: 'Принять',
+      essential: 'Только необходимые'
+    }
+  }[lang] || {
+    text: 'Acest site folosește cookie-uri esențiale pentru funcționare corectă și opționale pentru îmbunătățirea experienței.',
+    accept: 'Acceptă',
+    essential: 'Doar Esențiale'
+  };
+
+  function renderCookieBanner() {
+    if (document.getElementById('cookieBanner')) return;
+    const el = document.createElement('div');
+    el.id = 'cookieBanner';
+    el.className = 'cookie-banner';
+    el.setAttribute('role', 'dialog');
+    el.setAttribute('aria-label', 'Cookie preferences');
+    el.innerHTML = `
+      <p>${COOKIE_COPY.text}</p>
+      <div class="cookie-actions">
+        <button type="button" class="cookie-btn-accept" id="cookieAccept">${COOKIE_COPY.accept}</button>
+        <button type="button" class="cookie-btn-essential" id="cookieEssential">${COOKIE_COPY.essential}</button>
+      </div>
+    `;
+    document.body.appendChild(el);
+    const save = (val) => {
+      try { localStorage.setItem(CONSENT_KEY, val); } catch {}
+      el.remove();
+    };
+    document.getElementById('cookieAccept').addEventListener('click', () => save('accepted'));
+    document.getElementById('cookieEssential').addEventListener('click', () => save('rejected'));
+  }
+
+  let savedConsent = null;
+  try { savedConsent = localStorage.getItem(CONSENT_KEY); } catch {}
+  if (savedConsent !== 'accepted' && savedConsent !== 'rejected') {
+    renderCookieBanner();
+  }
+
+  // =========================================================================
+  // WSOD Marketing Hub — Cookieless Pulse v2 Analytics (s: 'dorian')
+  // =========================================================================
+  const _t0 = Date.now();
+  const _sid = Math.random().toString(36).slice(2, 10);
+  const _qs = new URLSearchParams(location.search);
+  const _utm = [_qs.get('utm_source'), _qs.get('utm_campaign'), _qs.get('utm_content')].filter(Boolean).join(' / ').slice(0, 60);
+  const _vw = (screen.width || innerWidth) + 'x' + (screen.height || innerHeight);
+  const _lg = navigator.language || '';
+  let _maxScroll = 0;
+
+  const _measureScroll = () => {
+    const h = document.documentElement.scrollHeight - innerHeight;
+    if (h > 0) {
+      const pct = Math.min(100, Math.round((scrollY / h) * 100));
+      if (pct > _maxScroll) _maxScroll = pct;
+    }
+  };
+
+  const _sendPulse = (ev, dur, lb) => {
+    try {
+      const body = JSON.stringify({
+        s: 'dorian',
+        e: ev,
+        p: location.pathname || '/',
+        r: ev === 'view' ? (document.referrer || '') : '',
+        d: dur || 0,
+        sc: ev === 'leave' ? _maxScroll : 0,
+        lg: _lg,
+        vw: _vw,
+        utm: ev === 'view' ? _utm : '',
+        lb: lb || '',
+        sid: _sid
+      });
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon('https://wsod.cloud/api/public/pulse-hit', new Blob([body], { type: 'text/plain' }));
+      } else {
+        fetch('https://wsod.cloud/api/public/pulse-hit', { method: 'POST', body, keepalive: true, mode: 'cors' });
+      }
+    } catch {}
+  };
+
+  _sendPulse('view', 0, '');
+  addEventListener('scroll', _measureScroll, { passive: true });
+  let _left = false;
+  const _onLeave = () => {
+    if (_left) return;
+    _left = true;
+    _measureScroll();
+    const sec = Math.round((Date.now() - _t0) / 1000);
+    if (sec >= 1) _sendPulse('leave', sec, '');
+  };
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') _onLeave(); });
+  window.addEventListener('pagehide', _onLeave);
+
+  document.addEventListener('click', (e) => {
+    const el = e.target.closest && e.target.closest('a,button');
+    if (!el) return;
+    const h = el.getAttribute('href') || '';
+    const txt = (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 36);
+    if (h.startsWith('tel:')) _sendPulse('call', 0, 'Telefon');
+    else if (h.includes('wa.me')) _sendPulse('lead', 0, 'WhatsApp');
+    else if (h.includes('t.me')) _sendPulse('lead', 0, 'Telegram');
+    else if (h.includes('maps.google.com')) _sendPulse('lead', 0, 'Google Maps');
+    else if (h.startsWith('mailto:')) _sendPulse('lead', 0, 'Email');
+    else if (txt && el.tagName === 'BUTTON') _sendPulse('click', 0, txt);
+  }, { passive: true });
 })();
