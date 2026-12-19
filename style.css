@@ -1690,3 +1690,7 @@ button {
     padding-bottom: 92px;
   }
 }
+
+.footer-legal{display:inline-flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.footer-legal a{color:#93c5fd;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:720px){.footer-bottom{flex-direction:column;align-items:flex-start}}
