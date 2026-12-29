@@ -189,68 +189,69 @@
   // Consent choices are managed once by wsod-consent.js on every page.
   // WSOD Marketing Hub — Cookieless Pulse v2 Analytics (s: 'dorian')
   // =========================================================================
-  const _t0 = Date.now();
-  const _sid = Math.random().toString(36).slice(2, 10);
-  const _qs = new URLSearchParams(location.search);
-  const _utm = [_qs.get('utm_source'), _qs.get('utm_campaign'), _qs.get('utm_content')].filter(Boolean).join(' / ').slice(0, 60);
-  const _vw = (screen.width || innerWidth) + 'x' + (screen.height || innerHeight);
-  const _lg = navigator.language || '';
-  let _maxScroll = 0;
-
-  const _measureScroll = () => {
-    const h = document.documentElement.scrollHeight - innerHeight;
-    if (h > 0) {
-      const pct = Math.min(100, Math.round((scrollY / h) * 100));
-      if (pct > _maxScroll) _maxScroll = pct;
-    }
-  };
-
-  const _sendPulse = (ev, dur, lb) => {
+  let pulseStarted = false;
+  function startPulse() {
+    if (pulseStarted || !['avocatdorianpicalau.info', 'www.avocatdorianpicalau.info'].includes(location.hostname)) return;
+    pulseStarted = true;
+    const _t0 = Date.now();
+    const _sid = Math.random().toString(36).slice(2, 10);
+    let source = '';
     try {
-      const body = JSON.stringify({
-        s: 'dorian',
-        e: ev,
-        p: location.pathname || '/',
-        r: ev === 'view' ? (document.referrer || '') : '',
-        d: dur || 0,
-        sc: ev === 'leave' ? _maxScroll : 0,
-        lg: _lg,
-        vw: _vw,
-        utm: ev === 'view' ? _utm : '',
-        lb: lb || '',
-        sid: _sid
-      });
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon('https://wsod.cloud/api/public/pulse-hit', new Blob([body], { type: 'text/plain' }));
-      } else {
-        fetch('https://wsod.cloud/api/public/pulse-hit', { method: 'POST', body, keepalive: true, mode: 'cors' });
-      }
+      const referrer = new URL(document.referrer);
+      if (['http:', 'https:'].includes(referrer.protocol)) source = referrer.origin;
     } catch {}
-  };
-
-  _sendPulse('view', 0, '');
-  addEventListener('scroll', _measureScroll, { passive: true });
-  let _left = false;
-  const _onLeave = () => {
-    if (_left) return;
-    _left = true;
-    _measureScroll();
-    const sec = Math.round((Date.now() - _t0) / 1000);
-    if (sec >= 1) _sendPulse('leave', sec, '');
-  };
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') _onLeave(); });
-  window.addEventListener('pagehide', _onLeave);
-
-  document.addEventListener('click', (e) => {
-    const el = e.target.closest && e.target.closest('a,button');
-    if (!el) return;
-    const h = el.getAttribute('href') || '';
-    const txt = (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 36);
-    if (h.startsWith('tel:')) _sendPulse('call', 0, 'Telefon');
-    else if (h.includes('wa.me')) _sendPulse('lead', 0, 'WhatsApp');
-    else if (h.includes('t.me')) _sendPulse('lead', 0, 'Telegram');
-    else if (h.includes('maps.google.com')) _sendPulse('lead', 0, 'Google Maps');
-    else if (h.startsWith('mailto:')) _sendPulse('lead', 0, 'Email');
-    else if (txt && el.tagName === 'BUTTON') _sendPulse('click', 0, txt);
-  }, { passive: true });
+    const _lg = navigator.language || '';
+    let _maxScroll = 0;
+    const _measureScroll = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      if (h > 0) {
+        const pct = Math.min(100, Math.round((scrollY / h) * 100));
+        if (pct > _maxScroll) _maxScroll = pct;
+      }
+    };
+    const _sendPulse = (ev, dur, lb) => {
+      try { if (localStorage.getItem('dorian_cookie_consent_v3') !== 'accepted') return; } catch { return; }
+      try {
+        const body = JSON.stringify({
+          s: 'dorian',
+          e: ev,
+          p: new URL(document.querySelector('link[rel=canonical]')?.href || location.origin).pathname,
+          r: ev === 'view' ? source : '',
+          d: dur || 0,
+          sc: ev === 'leave' ? _maxScroll : 0,
+          lg: _lg,
+          lb: lb || '',
+          sid: _sid
+        });
+        fetch('https://wsod.cloud/api/public/pulse-hit', {
+          method: 'POST', body, keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer'
+        }).catch(() => {});
+      } catch {}
+    };
+    _sendPulse('view', 0, '');
+    addEventListener('scroll', _measureScroll, { passive: true });
+    let _left = false;
+    const _onLeave = () => {
+      if (_left) return;
+      _left = true;
+      _measureScroll();
+      const sec = Math.round((Date.now() - _t0) / 1000);
+      if (sec >= 1) _sendPulse('leave', sec, '');
+    };
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') _onLeave(); });
+    window.addEventListener('pagehide', _onLeave);
+    document.addEventListener('click', (e) => {
+      const el = e.target.closest && e.target.closest('a,button');
+      if (!el) return;
+      const h = el.getAttribute('href') || '';
+      if (h.startsWith('tel:')) _sendPulse('call', 0, 'Telefon');
+      else if (h.includes('wa.me')) _sendPulse('lead', 0, 'WhatsApp');
+      else if (h.includes('t.me')) _sendPulse('lead', 0, 'Telegram');
+      else if (h.includes('maps.google.com')) _sendPulse('lead', 0, 'Google Maps');
+      else if (h.startsWith('mailto:')) _sendPulse('lead', 0, 'Email');
+    }, { passive: true });
+  }
+  window.addEventListener('pageshow', event => { if (event.persisted) location.reload(); });
+  window.addEventListener('dorian:statistics-accepted', startPulse);
+  try { if (localStorage.getItem('dorian_cookie_consent_v3') === 'accepted') startPulse(); } catch {}
 })();

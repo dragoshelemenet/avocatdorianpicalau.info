@@ -1,35 +1,33 @@
-/* WSOD COMPLIANT COOKIE CONSENT (GDPR / Legea 133/2011 RM) + GOOGLE CONSENT MODE V2 + MICROSOFT CLARITY (STRICT OPT-IN)
- * Implicit (până la „Acceptă”): 0 cookies de statistică/marketing, ad_storage = denied.
- * Clarity se încarcă exclusiv după „Acceptă”, amânat (2.4s + requestIdleCallback) și cu formularele mascate. */
+/* Analytics cookies require an explicit choice. */
 (function () {
   var CFG = window.WSOD_CONSENT || {};
-  var KEY = CFG.key || 'wsod_cookie_consent_v2';
+  var KEY = 'dorian_cookie_consent_v3';
   var lang = (document.documentElement.getAttribute('lang') || 'ro').toLowerCase().slice(0, 2);
   if (lang !== 'ru' && lang !== 'en') lang = 'ro';
 
   var COPY = {
-    ro: {
-      title: 'COOKIES & CONFIDENȚIALITATE (Legea nr. 133/2011):',
-      text: 'Folosim stocare tehnică strict necesară și, doar cu acordul tău explicit, statistici anonime și reluare anonimizată a navigării (Microsoft Clarity, Google Analytics).',
-      accept: 'Acceptă',
-      reject: 'Doar esențiale',
-      policy: 'Politica de cookies'
-    },
-    ru: {
-      title: 'COOKIES И КОНФИДЕНЦИАЛЬНОСТЬ (Закон № 133/2011):',
-      text: 'Мы используем только технически необходимые файлы и, с вашего явного согласия, анонимную статистику и анонимизированную запись навигации (Microsoft Clarity, Google Analytics).',
-      accept: 'Принять',
-      reject: 'Только необходимые',
-      policy: 'Политика cookies'
-    },
-    en: {
-      title: 'COOKIES & PRIVACY (Law no. 133/2011):',
-      text: 'We use strictly necessary technical storage and, only with your explicit consent, anonymous analytics and anonymised navigation replay (Microsoft Clarity, Google Analytics).',
-      accept: 'Accept',
-      reject: 'Essential only',
-      policy: 'Cookie Policy'
-    }
-  }[lang];
+  "ro": {
+    "title": "Cookie-uri și confidențialitate",
+    "text": "Cu acordul dumneavoastră, folosim cookie-uri pentru analiza traficului și înregistrarea interacțiunilor cu paginile site-ului.",
+    "accept": "Accept",
+    "reject": "Refuz",
+    "policy": "Politica privind cookie-urile"
+  },
+  "en": {
+    "title": "Cookies and privacy",
+    "text": "With your consent, we use cookies to analyse traffic and record how visitors interact with the website.",
+    "accept": "Accept",
+    "reject": "Decline",
+    "policy": "Cookie policy"
+  },
+  "ru": {
+    "title": "Файлы cookie и конфиденциальность",
+    "text": "С вашего согласия мы используем файлы cookie для анализа посещаемости и записи действий на страницах сайта.",
+    "accept": "Принять",
+    "reject": "Отклонить",
+    "policy": "Политика использования файлов cookie"
+  }
+}[lang];
 
   function safePath(raw, fallback) {
     var v = String(raw || '').trim();
@@ -117,11 +115,25 @@
     }, 2400);
   }
 
+  function addWithdrawal() {
+    const links = document.querySelector('.footer-legal');
+    if (!links || links.querySelector('[data-withdraw]')) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('data-withdraw', '');
+    button.textContent = ({ ro: 'Retrag acordul', en: 'Withdraw consent', ru: 'Отозвать согласие' })[lang.slice(0, 2)] || 'Withdraw consent';
+    button.style.cssText = 'background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:4px 0';
+    button.addEventListener('click', () => window.wsodResetConsent(true));
+    links.append(' · ', button);
+  }
+
   function bootConsent() {
+    addWithdrawal();
+    window.dispatchEvent(new Event('dorian:statistics-accepted'));
     window.gtag('consent', 'update', {
-      ad_storage: 'granted',
-      ad_user_data: 'granted',
-      ad_personalization: 'granted',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
       analytics_storage: 'granted'
     });
     loadGA();
@@ -153,13 +165,13 @@
     bar.setAttribute('role', 'dialog');
     bar.setAttribute('aria-live', 'polite');
     bar.setAttribute('aria-label', COPY.title);
-    bar.style.cssText = 'position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:min(720px,calc(100vw - 24px));z-index:99999;padding:15px 18px;border-radius:18px;background:rgba(9,15,28,0.96);color:#f5f7ff;border:1px solid rgba(255,255,255,0.18);box-shadow:0 16px 40px rgba(0,0,0,0.42);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:12.8px;line-height:1.5;backdrop-filter:blur(12px)';
+    bar.style.cssText = 'position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:min(1000px,calc(100vw - 24px));box-sizing:border-box;max-height:calc(100dvh - 110px);overflow:auto;z-index:99999;padding:15px 18px;border-radius:18px;background:rgba(9,15,28,0.96);color:#f5f7ff;border:1px solid rgba(255,255,255,0.18);box-shadow:0 16px 40px rgba(0,0,0,0.42);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.5;backdrop-filter:blur(12px)';
     bar.innerHTML = '<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">' +
-      '<div style="flex:1 1 380px"><strong style="color:#7dd3fc">' + COPY.title + '</strong> ' + COPY.text +
+      '<div style="flex:1 1 425px"><strong style="display:block;margin-bottom:5px;font-size:16px;color:#fff">' + COPY.title + '</strong> ' + COPY.text +
       ' <a href="' + cookiesUrl + '" style="color:#7dd3fc;text-decoration:underline;font-weight:700">' + COPY.policy + '</a>.</div>' +
-      '<div style="display:flex;gap:8px;align-items:center;margin-left:auto">' +
-      '<button type="button" data-consent="rejected" style="padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.28);background:transparent;color:#fff;font-size:12px;font-weight:600;cursor:pointer">' + COPY.reject + '</button>' +
-      '<button type="button" data-consent="accepted" style="padding:8px 18px;border-radius:999px;border:none;background:#38bdf8;color:#03121e;font-size:12px;font-weight:800;cursor:pointer">' + COPY.accept + '</button>' +
+      '<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-inline:auto">' +
+      '<button type="button" data-consent="rejected" style="padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.28);background:transparent;color:#fff;min-height:44px;min-width:108px;font-size:14px;font-weight:600;cursor:pointer">' + COPY.reject + '</button>' +
+      '<button type="button" data-consent="accepted" style="padding:8px 18px;border-radius:999px;border:none;background:#38bdf8;color:#03121e;min-height:44px;min-width:108px;font-size:14px;font-weight:800;cursor:pointer">' + COPY.accept + '</button>' +
       '</div></div>';
     bar.addEventListener('click', function (ev) {
       var btn = ev.target && ev.target.closest ? ev.target.closest('button[data-consent]') : null;
@@ -175,14 +187,26 @@
   function init() {
     var saved = null;
     try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (!saved) {
+      try {
+        if (localStorage.getItem('dorian_cookie_consent_v2') === 'rejected') {
+          saved = 'rejected';
+          persist(saved);
+        }
+      } catch (_) {}
+    }
     if (saved === 'accepted') { bootConsent(); return; }
     if (saved === 'rejected') { return; }
     showBanner();
   }
 
+  window.addEventListener('storage', function (e) {
+    if ((e.key === KEY || e.key === null) && e.newValue !== 'accepted') location.reload();
+  });
   window.wsodOpenConsent = showBanner;
-  window.wsodResetConsent = function () {
-    try { localStorage.removeItem(KEY); } catch (e) {}
+  window.wsodResetConsent = function (withdraw) {
+    try { localStorage.removeItem('dorian_cookie_consent_v2'); localStorage.removeItem(KEY);
+      if (withdraw === true) localStorage.setItem(KEY, 'rejected'); } catch (e) {}
     clearOptionalCookies();
     location.reload();
   };
