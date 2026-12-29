@@ -1694,3 +1694,17 @@ button {
 .footer-legal{display:inline-flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
 .footer-legal a{color:#93c5fd;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:720px){.footer-bottom{flex-direction:column;align-items:flex-start}}
+
+.blog-featured-card.guide-card {display:block}
+.records {overflow-x:auto;margin:1.25rem 0}
+.records table {width:100%;border-collapse:collapse;font-size:clamp(.875rem,2vw,1rem)}
+.records th,.records td {text-align:left;vertical-align:top;padding:.65rem;border-bottom:1px solid #ccd4df}
+.records th {background:#f0f4fa;color:#071e46}
+.article-content,.subpage-hero-inner>div,.article-layout>* {min-width:0;overflow-wrap:anywhere}
+.article-content blockquote {margin:1rem 0;padding:1rem;border-left:3px solid #071e46;background:#f0f4fa}
+@media(max-width:860px){
+ .nav-right {overflow-y:auto;visibility:hidden}
+ .nav-right.open {visibility:visible}
+ .menu-toggle {position:relative;z-index:1100;min-width:44px;min-height:44px}
+ .records td,.records th {padding:.4rem}
+}

@@ -50,6 +50,13 @@
   const menuToggle = document.getElementById('menuToggle');
   const navRight = document.getElementById('navRight');
   if (menuToggle && navRight) {
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && navRight.classList.contains('open')) {
+        navRight.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.focus();
+      }
+    });
     menuToggle.addEventListener('click', () => {
       const open = navRight.classList.toggle('open');
       menuToggle.setAttribute('aria-expanded', String(open));
@@ -132,7 +139,7 @@
           card.className = 'testimonial-card';
           card.innerHTML = `
             <div>
-              <div class="testimonial-stars" aria-label="5/5">★★★★★</div>
+
               <p class="testimonial-quote">${isLong ? `„${cleanQuote.slice(0, 210).trim()}…”` : `„${cleanQuote}”`}</p>
             </div>
             <div>
