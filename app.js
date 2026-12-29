@@ -186,61 +186,7 @@
   loadTestimonials();
 
   // =========================================================================
-  // GDPR Cookie Consent Banner (RO / EN / RU)
-  // =========================================================================
-  const CONSENT_KEY = 'dp_cookie_consent_v1';
-  const COOKIE_COPY = {
-    ro: {
-      text: 'Acest site folosește cookie-uri esențiale pentru funcționare corectă și opționale pentru îmbunătățirea experienței. Puteți alege ce acceptați.',
-      accept: 'Acceptă',
-      essential: 'Doar Esențiale'
-    },
-    en: {
-      text: 'This website uses essential cookies for proper operation and optional cookies to improve your experience. You can choose your preference.',
-      accept: 'Accept',
-      essential: 'Essential Only'
-    },
-    ru: {
-      text: 'Этот сайт использует необходимые файлы cookie для корректной работы и дополнительные для улучшения удобства. Вы можете выбрать настройки.',
-      accept: 'Принять',
-      essential: 'Только необходимые'
-    }
-  }[lang] || {
-    text: 'Acest site folosește cookie-uri esențiale pentru funcționare corectă și opționale pentru îmbunătățirea experienței.',
-    accept: 'Acceptă',
-    essential: 'Doar Esențiale'
-  };
-
-  function renderCookieBanner() {
-    if (document.getElementById('cookieBanner')) return;
-    const el = document.createElement('div');
-    el.id = 'cookieBanner';
-    el.className = 'cookie-banner';
-    el.setAttribute('role', 'dialog');
-    el.setAttribute('aria-label', 'Cookie preferences');
-    el.innerHTML = `
-      <p>${COOKIE_COPY.text}</p>
-      <div class="cookie-actions">
-        <button type="button" class="cookie-btn-accept" id="cookieAccept">${COOKIE_COPY.accept}</button>
-        <button type="button" class="cookie-btn-essential" id="cookieEssential">${COOKIE_COPY.essential}</button>
-      </div>
-    `;
-    document.body.appendChild(el);
-    const save = (val) => {
-      try { localStorage.setItem(CONSENT_KEY, val); } catch {}
-      el.remove();
-    };
-    document.getElementById('cookieAccept').addEventListener('click', () => save('accepted'));
-    document.getElementById('cookieEssential').addEventListener('click', () => save('rejected'));
-  }
-
-  let savedConsent = null;
-  try { savedConsent = localStorage.getItem(CONSENT_KEY); } catch {}
-  if (savedConsent !== 'accepted' && savedConsent !== 'rejected') {
-    renderCookieBanner();
-  }
-
-  // =========================================================================
+  // Consent choices are managed once by wsod-consent.js on every page.
   // WSOD Marketing Hub — Cookieless Pulse v2 Analytics (s: 'dorian')
   // =========================================================================
   const _t0 = Date.now();
