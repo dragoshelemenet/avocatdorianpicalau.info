@@ -583,4 +583,64 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://avocatdorianpicalau.info/en/legal-consultation.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatdorianpicalau.info/consultatie-juridica.html" />
   </url>
+  <url>
+    <loc>https://avocatdorianpicalau.info/mostenire-succesiune.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatdorianpicalau.info/mostenire-succesiune.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://avocatdorianpicalau.info/ru/nasledstvo-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatdorianpicalau.info/en/inheritance-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatdorianpicalau.info/mostenire-succesiune.html" />
+  </url>
+  <url>
+    <loc>https://avocatdorianpicalau.info/accident-rutier-permis.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatdorianpicalau.info/accident-rutier-permis.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://avocatdorianpicalau.info/ru/dtp-lishenie-prav.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatdorianpicalau.info/en/traffic-accident-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatdorianpicalau.info/accident-rutier-permis.html" />
+  </url>
+  <url>
+    <loc>https://avocatdorianpicalau.info/ru/nasledstvo-moldova.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatdorianpicalau.info/mostenire-succesiune.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://avocatdorianpicalau.info/ru/nasledstvo-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatdorianpicalau.info/en/inheritance-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatdorianpicalau.info/mostenire-succesiune.html" />
+  </url>
+  <url>
+    <loc>https://avocatdorianpicalau.info/en/inheritance-moldova.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatdorianpicalau.info/mostenire-succesiune.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://avocatdorianpicalau.info/ru/nasledstvo-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatdorianpicalau.info/en/inheritance-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatdorianpicalau.info/mostenire-succesiune.html" />
+  </url>
+  <url>
+    <loc>https://avocatdorianpicalau.info/ru/dtp-lishenie-prav.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatdorianpicalau.info/accident-rutier-permis.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://avocatdorianpicalau.info/ru/dtp-lishenie-prav.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatdorianpicalau.info/en/traffic-accident-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatdorianpicalau.info/accident-rutier-permis.html" />
+  </url>
+  <url>
+    <loc>https://avocatdorianpicalau.info/en/traffic-accident-moldova.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatdorianpicalau.info/accident-rutier-permis.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://avocatdorianpicalau.info/ru/dtp-lishenie-prav.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatdorianpicalau.info/en/traffic-accident-moldova.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatdorianpicalau.info/accident-rutier-permis.html" />
+  </url>
 </urlset>
