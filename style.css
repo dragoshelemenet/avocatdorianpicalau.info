@@ -2462,3 +2462,189 @@ button {
     padding: 13px 16px;
   }
 }
+
+/* ==========================================================================
+   INTERACTIVE DEPTH & ARCHITECTURAL CRAFT (v9)
+   ========================================================================== */
+.card-watermark {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  width: 112px;
+  height: 112px;
+  color: #061838;
+  opacity: 0.035;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease, color 0.3s ease;
+}
+.service-card:hover .card-watermark {
+  color: var(--gold-light);
+  opacity: 0.11;
+  transform: scale(1.06) rotate(-3deg);
+}
+
+/* Interactive Case Selector inside Deep Navy Band */
+.case-selector-box {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  border-top: 3px solid var(--gold);
+  border-radius: 6px;
+  padding: 24px 26px 26px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.36);
+}
+.case-selector-head {
+  margin-bottom: 16px;
+}
+.case-selector-head h2 {
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+.case-selector-head p {
+  font-size: 0.84rem;
+  color: var(--gold-light);
+  margin: 0;
+}
+.case-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.case-tab {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 4px;
+  transition: all 0.18s ease;
+}
+.case-tab:hover {
+  border-color: var(--gold-light);
+  color: var(--white);
+}
+.case-tab.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #041026;
+  font-weight: 700;
+}
+.case-panel {
+  background: rgba(4, 15, 36, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  padding: 18px 20px;
+}
+.case-panel-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-light);
+  margin-bottom: 10px;
+}
+.case-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 0;
+}
+.case-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 0.89rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.45;
+}
+.case-checklist li::before {
+  content: "✓";
+  color: var(--gold-light);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.case-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.case-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 4px;
+  background: var(--gold);
+  color: #041026;
+  font-weight: 700;
+  font-size: 0.84rem;
+  transition: background-color 0.16s ease;
+}
+.case-wa-btn:hover {
+  background: var(--gold-light);
+}
+.case-guide-link {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.case-guide-link:hover {
+  color: var(--white);
+}
+.case-all-guides {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 0.8rem;
+}
+.case-all-guides a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.case-all-guides a:hover {
+  color: var(--gold-light);
+}
+
+/* Office Mini-Card inside FAQ CTA */
+.office-map-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 11px 14px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(197, 160, 89, 0.25);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+.office-map-link:hover {
+  background: rgba(197, 160, 89, 0.14);
+  border-color: var(--gold-light);
+}
+
+/* Subtle Scroll Reveal */
+.reveal-ready {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.45s ease, transform 0.45s ease, background-color 0.28s ease, color 0.28s ease;
+}
+.reveal-ready.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}

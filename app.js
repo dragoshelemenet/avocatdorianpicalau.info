@@ -187,3 +187,41 @@
 
   // =========================================================================
 })();
+
+/* Interactive Case Selector & Subtle Scroll Reveal (v9) */
+(function initCaseSelector() {
+  const tabs = document.querySelectorAll('.case-tab');
+  const panels = document.querySelectorAll('.case-panel');
+  if (tabs.length && panels.length) {
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-case');
+        tabs.forEach(t => {
+          const active = t === tab;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        panels.forEach(p => {
+          const match = p.getAttribute('data-panel') === target;
+          p.classList.toggle('active', match);
+          p.hidden = !match;
+        });
+      });
+    });
+  }
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const els = document.querySelectorAll('.service-card, .domain-chip, .guides-card, .faq-cta-card');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in-view');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    els.forEach(el => {
+      el.classList.add('reveal-ready');
+      io.observe(el);
+    });
+  }
+})();
