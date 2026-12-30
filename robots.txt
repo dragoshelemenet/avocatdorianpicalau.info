@@ -24,3 +24,4 @@ User-agent: Applebot
 Allow: /
 
 Sitemap: https://avocatdorianpicalau.info/sitemap.xml
+# LLMs: https://avocatdorianpicalau.info/llms.txt
