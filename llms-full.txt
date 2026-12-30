@@ -44,3 +44,8 @@ Canonical website: https://avocatdorianpicalau.info/
   A: Yes. Online consultations are available in Romanian, Russian, and English. During the consultation the lawyer explains what documents and power of attorney are needed and whether personal attendance is required.
 - Q: Where is the law office located?
   A: str. București, 34, Chișinău, Republic of Moldova (correspondence address: str. Nicolae H. Costin 44/2, Chișinău).
+
+## 5. Additional High-Intent Guides
+- Legal Fees & Cost Structure: https://avocatdorianpicalau.info/onorariu-avocat-chisinau.html (RO), /ru/stoimost-uslug-advokata.html (RU), /en/lawyer-fees-chisinau.html (EN)
+- Power of Attorney & Representation from Abroad: https://avocatdorianpicalau.info/procura-reprezentare-diaspora.html (RO), /ru/doverennost-iz-za-granitsy.html (RU), /en/power-of-attorney-moldova.html (EN)
+- Property Division & Child Alimony: https://avocatdorianpicalau.info/partaj-pensie-alimentara.html (RO), /ru/razdel-imuschestva-alimenty.html (RU), /en/property-division-alimony-moldova.html (EN)
