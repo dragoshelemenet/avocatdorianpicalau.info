@@ -5,6 +5,9 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 
@@ -14,7 +17,13 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
 User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: PerplexityBot
@@ -23,5 +32,12 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
 Sitemap: https://avocatdorianpicalau.info/sitemap.xml
 # LLMs: https://avocatdorianpicalau.info/llms.txt
+# LLMs-Full: https://avocatdorianpicalau.info/llms-full.txt

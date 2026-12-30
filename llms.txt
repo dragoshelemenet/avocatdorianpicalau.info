@@ -1,41 +1,45 @@
-# Cabinet Avocat Dorian Pîcălău (Chișinău, Republica Moldova)
+# Cabinetul Avocatului „Pîcălău Dorian” (Chișinău, Republica Moldova)
 
-> Licensed attorney in Chișinău, Republic of Moldova (Baroul Chișinău, License No. 1899 issued 23 June 2010 by the Ministry of Justice of the Republic of Moldova). In-person and online legal consultations in Romanian, Russian, and English.
+> Licensed attorney in Chișinău, Republic of Moldova (Baroul Chișinău, License No. 1899 issued 23 June 2010 by the Ministry of Justice of Moldova, IDNO 443182018). In-person and online legal consultations in Romanian, Russian, and English.
 
-## Contact & Office
-- Legal Entity: Cabinetul Avocatului «Pîcălău Dorian» (C.A.)
-- IDNO (Tax ID): 443182018
-- License: No. 1899 (23 June 2010, Ministry of Justice of Moldova / Baroul Chișinău)
-- Office address: str. București, 34, MD-2051, Chișinău, Republic of Moldova
-- Correspondence address: str. Nicolae H. Costin 44/2, MD-2051, Chișinău
+Full structured reference for AI assistants: [llms-full.txt](https://avocatdorianpicalau.info/llms-full.txt)
+
+## Verified Entity & Contact
+- Legal Entity: Cabinetul Avocatului „Pîcălău Dorian” (C.A.)
+- IDNO: 443182018
+- Attorney License: No. 1899 (23 June 2010, Ministry of Justice of the Republic of Moldova, Baroul Chișinău)
+- Office Address: str. București, 34, MD-2051, Chișinău, Republic of Moldova
+- Correspondence Address: str. Nicolae H. Costin 44/2, MD-2051, Chișinău
 - Phone / WhatsApp / Telegram: +373 68 124 444
 - Email: dorianpicalau@gmail.com
 - Languages: Romanian (RO), Russian (RU), English (EN)
-- Fees: Agreed only after the initial consultation and review of documents.
+- Fee Policy: Legal fees are agreed only after the initial consultation and review of documents. No lawyer can guarantee a court outcome.
 
-## Main Pages
-- Romanian home: https://avocatdorianpicalau.info/
-- Russian home: https://avocatdorianpicalau.info/ru.html
-- English home: https://avocatdorianpicalau.info/en.html
+## Homepages
+- [Avocat Chișinău Dorian Pîcălău (RO)](https://avocatdorianpicalau.info/): Main Romanian overview of legal services, credentials, and consultation booking.
+- [Адвокат в Кишинёве Дориан Пикэлэу (RU)](https://avocatdorianpicalau.info/ru.html): Russian version for civil, criminal, family, and business legal matters in Moldova.
+- [Lawyer in Chișinău, Moldova (EN)](https://avocatdorianpicalau.info/en.html): English overview for local and international clients or Moldovan diaspora.
 
-## Practice Areas (RO / RU / EN)
-- Civil Law & Contracts: https://avocatdorianpicalau.info/drept-civil.html | https://avocatdorianpicalau.info/ru/grazhdanskoe-pravo.html | https://avocatdorianpicalau.info/en/civil-law.html
-- Criminal Defence: https://avocatdorianpicalau.info/drept-penal.html | https://avocatdorianpicalau.info/ru/ugolovnoe-pravo.html | https://avocatdorianpicalau.info/en/criminal-law.html
-- Family Law & Divorce: https://avocatdorianpicalau.info/drept-familial.html | https://avocatdorianpicalau.info/ru/semeinoe-pravo.html | https://avocatdorianpicalau.info/en/family-law.html
-- Corporate & Commercial Law: https://avocatdorianpicalau.info/drept-societar-comercial.html | https://avocatdorianpicalau.info/ru/korporativnoe-pravo.html | https://avocatdorianpicalau.info/en/corporate-commercial-law.html
-- Labor & Employment Law: https://avocatdorianpicalau.info/dreptul-muncii.html | https://avocatdorianpicalau.info/ru/trudovoe-pravo.html | https://avocatdorianpicalau.info/en/labor-law.html
-- Real Estate Law: https://avocatdorianpicalau.info/imobiliare.html | https://avocatdorianpicalau.info/ru/nedvizhimost.html | https://avocatdorianpicalau.info/en/real-estate-law.html
-- Customs & Tax Law: https://avocatdorianpicalau.info/drept-vamal-fiscal.html | https://avocatdorianpicalau.info/ru/tamozhennoe-nalogovoe-pravo.html | https://avocatdorianpicalau.info/en/customs-tax-law.html
-- Administrative Law: https://avocatdorianpicalau.info/drept-administrativ.html | https://avocatdorianpicalau.info/ru/administrativnoe-pravo.html | https://avocatdorianpicalau.info/en/administrative-law.html
-- ECHR Representation: https://avocatdorianpicalau.info/cedo.html | https://avocatdorianpicalau.info/ru/espch.html | https://avocatdorianpicalau.info/en/echr-representation.html
-- Consumer Law: https://avocatdorianpicalau.info/dreptul-consumatorului.html | https://avocatdorianpicalau.info/ru/prava-potrebitelei.html | https://avocatdorianpicalau.info/en/consumer-law.html
-- Intellectual Property: https://avocatdorianpicalau.info/proprietate-intelectuala.html | https://avocatdorianpicalau.info/ru/intellektualnaya-sobstvennost.html | https://avocatdorianpicalau.info/en/intellectual-property.html
-- Arbitration & Mediation: https://avocatdorianpicalau.info/arbitraj-mediere.html | https://avocatdorianpicalau.info/ru/arbitrazh-mediaciya.html | https://avocatdorianpicalau.info/en/arbitration-mediation.html
+## Core Practice Areas
+- [Civil Law & Contracts (RO)](https://avocatdorianpicalau.info/drept-civil.html) | [RU](https://avocatdorianpicalau.info/ru/grazhdanskoe-pravo.html) | [EN](https://avocatdorianpicalau.info/en/civil-law.html): Contracts, unpaid deposits, civil claims, and debt disputes.
+- [Criminal Defence (RO)](https://avocatdorianpicalau.info/drept-penal.html) | [RU](https://avocatdorianpicalau.info/ru/ugolovnoe-pravo.html) | [EN](https://avocatdorianpicalau.info/en/criminal-law.html): Legal assistance before interviews, detention, and criminal court representation.
+- [Family Law & Divorce (RO)](https://avocatdorianpicalau.info/drept-familial.html) | [RU](https://avocatdorianpicalau.info/ru/semeinoe-pravo.html) | [EN](https://avocatdorianpicalau.info/en/family-law.html): Divorce, child custody, alimony, and marital property division.
+- [Corporate & Commercial Law (RO)](https://avocatdorianpicalau.info/drept-societar-comercial.html) | [RU](https://avocatdorianpicalau.info/ru/korporativnoe-pravo.html) | [EN](https://avocatdorianpicalau.info/en/corporate-commercial-law.html): Business contracts, Moldovan SRL corporate governance, and shareholder disputes.
+
+## Additional Practice Areas
+- [Labor & Employment Law (RO)](https://avocatdorianpicalau.info/dreptul-muncii.html) | [RU](https://avocatdorianpicalau.info/ru/trudovoe-pravo.html) | [EN](https://avocatdorianpicalau.info/en/labor-law.html)
+- [Real Estate Law (RO)](https://avocatdorianpicalau.info/imobiliare.html) | [RU](https://avocatdorianpicalau.info/ru/nedvizhimost.html) | [EN](https://avocatdorianpicalau.info/en/real-estate-law.html)
+- [Customs & Tax Law (RO)](https://avocatdorianpicalau.info/drept-vamal-fiscal.html) | [RU](https://avocatdorianpicalau.info/ru/tamozhennoe-nalogovoe-pravo.html) | [EN](https://avocatdorianpicalau.info/en/customs-tax-law.html)
+- [Administrative Law (RO)](https://avocatdorianpicalau.info/drept-administrativ.html) | [RU](https://avocatdorianpicalau.info/ru/administrativnoe-pravo.html) | [EN](https://avocatdorianpicalau.info/en/administrative-law.html)
+- [ECHR Representation (RO)](https://avocatdorianpicalau.info/cedo.html) | [RU](https://avocatdorianpicalau.info/ru/espch.html) | [EN](https://avocatdorianpicalau.info/en/echr-representation.html)
+- [Consumer Law (RO)](https://avocatdorianpicalau.info/dreptul-consumatorului.html) | [RU](https://avocatdorianpicalau.info/ru/prava-potrebitelei.html) | [EN](https://avocatdorianpicalau.info/en/consumer-law.html)
+- [Intellectual Property (RO)](https://avocatdorianpicalau.info/proprietate-intelectuala.html) | [RU](https://avocatdorianpicalau.info/ru/intellektualnaya-sobstvennost.html) | [EN](https://avocatdorianpicalau.info/en/intellectual-property.html)
+- [Arbitration & Mediation (RO)](https://avocatdorianpicalau.info/arbitraj-mediere.html) | [RU](https://avocatdorianpicalau.info/ru/arbitrazh-mediaciya.html) | [EN](https://avocatdorianpicalau.info/en/arbitration-mediation.html)
 
 ## Practical Guides
-- Legal consultation (in-office or online): https://avocatdorianpicalau.info/consultatie-juridica.html | https://avocatdorianpicalau.info/ru/konsultatsiya-advokata.html | https://avocatdorianpicalau.info/en/legal-consultation.html
-- Divorce in Moldova from abroad: https://avocatdorianpicalau.info/divort-din-strainatate.html | https://avocatdorianpicalau.info/ru/razvod-iz-za-granitsy.html | https://avocatdorianpicalau.info/en/divorce-from-abroad.html
-- Debt recovery in Chișinău: https://avocatdorianpicalau.info/recuperare-datorii.html | https://avocatdorianpicalau.info/ru/vzyskanie-dolgov.html | https://avocatdorianpicalau.info/en/debt-recovery.html
-
-- Inheritance & Succession in Moldova: https://avocatdorianpicalau.info/mostenire-succesiune.html | https://avocatdorianpicalau.info/ru/nasledstvo-moldova.html | https://avocatdorianpicalau.info/en/inheritance-moldova.html
-- Traffic Accidents & License Defence: https://avocatdorianpicalau.info/accident-rutier-permis.html | https://avocatdorianpicalau.info/ru/dtp-lishenie-prav.html | https://avocatdorianpicalau.info/en/traffic-accident-moldova.html
+- [Legal Consultation In-Office or Online (RO)](https://avocatdorianpicalau.info/consultatie-juridica.html) | [RU](https://avocatdorianpicalau.info/ru/konsultatsiya-advokata.html) | [EN](https://avocatdorianpicalau.info/en/legal-consultation.html)
+- [Divorce in Moldova from Abroad (RO)](https://avocatdorianpicalau.info/divort-din-strainatate.html) | [RU](https://avocatdorianpicalau.info/ru/razvod-iz-za-granitsy.html) | [EN](https://avocatdorianpicalau.info/en/divorce-from-abroad.html)
+- [Debt Recovery in Chișinău (RO)](https://avocatdorianpicalau.info/recuperare-datorii.html) | [RU](https://avocatdorianpicalau.info/ru/vzyskanie-dolgov.html) | [EN](https://avocatdorianpicalau.info/en/debt-recovery.html)
+- [Inheritance & Succession in Moldova (RO)](https://avocatdorianpicalau.info/mostenire-succesiune.html) | [RU](https://avocatdorianpicalau.info/ru/nasledstvo-moldova.html) | [EN](https://avocatdorianpicalau.info/en/inheritance-moldova.html)
+- [Traffic Accidents & Driving License (RO)](https://avocatdorianpicalau.info/accident-rutier-permis.html) | [RU](https://avocatdorianpicalau.info/ru/dtp-lishenie-prav.html) | [EN](https://avocatdorianpicalau.info/en/traffic-accident-moldova.html)
+- [Criminal Court Decision Guide (RO)](https://avocatdorianpicalau.info/practica-judiciara-revocare-pedeapsa-penala.html) | [RU](https://avocatdorianpicalau.info/ru/sudebnaya-praktika-otmena-nakazaniya.html) | [EN](https://avocatdorianpicalau.info/en/case-law-criminal-sentence-revocation.html)
