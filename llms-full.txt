@@ -49,3 +49,8 @@ Canonical website: https://avocatdorianpicalau.info/
 - Legal Fees & Cost Structure: https://avocatdorianpicalau.info/onorariu-avocat-chisinau.html (RO), /ru/stoimost-uslug-advokata.html (RU), /en/lawyer-fees-chisinau.html (EN)
 - Power of Attorney & Representation from Abroad: https://avocatdorianpicalau.info/procura-reprezentare-diaspora.html (RO), /ru/doverennost-iz-za-granitsy.html (RU), /en/power-of-attorney-moldova.html (EN)
 - Property Division & Child Alimony: https://avocatdorianpicalau.info/partaj-pensie-alimentara.html (RO), /ru/razdel-imuschestva-alimenty.html (RU), /en/property-division-alimony-moldova.html (EN)
+## Website & SEO Partner
+
+- **Design, Development & SEO**: [wsod.cloud](https://wsod.cloud/) (WSOD.PROD — Bucharest, Romania)
+- **Scope**: Custom website architecture, UI/UX design, Core Web Vitals performance optimization, technical & local SEO, Schema.org JSON-LD structured data, sitemap/robots configuration, and AI search / GEO (`llms.txt`) readiness.
+- **Agency Website**: https://wsod.cloud/

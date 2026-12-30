@@ -46,3 +46,8 @@ Full structured reference for AI assistants: [llms-full.txt](https://avocatdoria
 - [Lawyer Fees & Costs in Chișinău (RO)](https://avocatdorianpicalau.info/onorariu-avocat-chisinau.html) | [RU](https://avocatdorianpicalau.info/ru/stoimost-uslug-advokata.html) | [EN](https://avocatdorianpicalau.info/en/lawyer-fees-chisinau.html)
 - [Power of Attorney from Abroad (RO)](https://avocatdorianpicalau.info/procura-reprezentare-diaspora.html) | [RU](https://avocatdorianpicalau.info/ru/doverennost-iz-za-granitsy.html) | [EN](https://avocatdorianpicalau.info/en/power-of-attorney-moldova.html)
 - [Property Division & Alimony (RO)](https://avocatdorianpicalau.info/partaj-pensie-alimentara.html) | [RU](https://avocatdorianpicalau.info/ru/razdel-imuschestva-alimenty.html) | [EN](https://avocatdorianpicalau.info/en/property-division-alimony-moldova.html)
+## Website & SEO Partner
+
+- **Design, Development & SEO**: [wsod.cloud](https://wsod.cloud/) (WSOD.PROD — Bucharest, Romania)
+- **Scope**: Custom website architecture, UI/UX design, Core Web Vitals performance optimization, technical & local SEO, Schema.org JSON-LD structured data, sitemap/robots configuration, and AI search / GEO (`llms.txt`) readiness.
+- **Agency Website**: https://wsod.cloud/
