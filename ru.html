@@ -23,11 +23,29 @@
   <meta name="twitter:description" content="Адвокат в Кишинёве, лицензия № 1899. Консультации в офисе и онлайн на русском, румынском и английском по гражданским, уголовным, семейным и бизнес-делам." />
   <meta name="twitter:image" content="https://avocatdorianpicalau.info/attachments/dorian-cutout.png" />
   <link rel="icon" type="image/png" href="/attachments/scales.png" />
+  <link rel="apple-touch-icon" href="/attachments/logo.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="preload" as="image" href="/attachments/dorian-cutout.webp" type="image/webp" fetchpriority="high" />
   <link href="/assets/fonts/local.css" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://avocatdorianpicalau.info/#website",
+      "url": "https://avocatdorianpicalau.info/",
+      "name": "Адвокат Дориан Пикэлэу",
+      "alternateName": "Cabinet Avocat Dorian Pîcălău",
+      "inLanguage": [
+        "ro",
+        "ru",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://avocatdorianpicalau.info/#legalservice"
+      }
+    },
     {
       "@type": [
         "Attorney",
@@ -166,6 +184,22 @@
               "@type": "Service",
               "name": "Арбитраж и медиация",
               "url": "https://avocatdorianpicalau.info/ru/arbitrazh-mediaciya.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Наследство и споры наследников",
+              "url": "https://avocatdorianpicalau.info/ru/nasledstvo-moldova.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "ДТП и водительские права",
+              "url": "https://avocatdorianpicalau.info/ru/dtp-lishenie-prav.html"
             }
           }
         ]

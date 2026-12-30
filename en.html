@@ -23,11 +23,29 @@
   <meta name="twitter:description" content="Licensed lawyer in Chișinău, Moldova (License No. 1899). Consultations in English, Romanian, and Russian for civil, criminal, family, and corporate cases." />
   <meta name="twitter:image" content="https://avocatdorianpicalau.info/attachments/dorian-cutout.png" />
   <link rel="icon" type="image/png" href="/attachments/scales.png" />
+  <link rel="apple-touch-icon" href="/attachments/logo.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="preload" as="image" href="/attachments/dorian-cutout.webp" type="image/webp" fetchpriority="high" />
   <link href="/assets/fonts/local.css" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://avocatdorianpicalau.info/#website",
+      "url": "https://avocatdorianpicalau.info/",
+      "name": "Lawyer Dorian Pîcălău",
+      "alternateName": "Cabinet Avocat Dorian Pîcălău",
+      "inLanguage": [
+        "ro",
+        "ru",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://avocatdorianpicalau.info/#legalservice"
+      }
+    },
     {
       "@type": [
         "Attorney",
@@ -166,6 +184,22 @@
               "@type": "Service",
               "name": "Arbitration and Mediation",
               "url": "https://avocatdorianpicalau.info/en/arbitration-mediation.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Inheritance and Succession",
+              "url": "https://avocatdorianpicalau.info/en/inheritance-moldova.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Traffic Accidents and Driving License",
+              "url": "https://avocatdorianpicalau.info/en/traffic-accident-moldova.html"
             }
           }
         ]

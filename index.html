@@ -23,11 +23,29 @@
   <meta name="twitter:description" content="Avocat în Chișinău, Baroul Chișinău (licența nr. 1899). Consultații la birou sau online în română, rusă și engleză pentru litigii civile, penale și divorț." />
   <meta name="twitter:image" content="https://avocatdorianpicalau.info/attachments/dorian-cutout.png" />
   <link rel="icon" type="image/png" href="/attachments/scales.png" />
+  <link rel="apple-touch-icon" href="/attachments/logo.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="preload" as="image" href="/attachments/dorian-cutout.webp" type="image/webp" fetchpriority="high" />
   <link href="/assets/fonts/local.css" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://avocatdorianpicalau.info/#website",
+      "url": "https://avocatdorianpicalau.info/",
+      "name": "Avocat Dorian Pîcălău",
+      "alternateName": "Cabinet Avocat Dorian Pîcălău",
+      "inLanguage": [
+        "ro",
+        "ru",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://avocatdorianpicalau.info/#legalservice"
+      }
+    },
     {
       "@type": [
         "Attorney",
@@ -166,6 +184,22 @@
               "@type": "Service",
               "name": "Arbitraj și Mediere",
               "url": "https://avocatdorianpicalau.info/arbitraj-mediere.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Moștenire și succesiune",
+              "url": "https://avocatdorianpicalau.info/mostenire-succesiune.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Accident rutier și permis",
+              "url": "https://avocatdorianpicalau.info/accident-rutier-permis.html"
             }
           }
         ]

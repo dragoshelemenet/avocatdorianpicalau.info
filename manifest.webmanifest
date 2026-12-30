@@ -1,0 +1,20 @@
+{
+  "name": "Avocat Dorian Pîcălău — Chișinău",
+  "short_name": "Avocat Pîcălău",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071e46",
+  "theme_color": "#071e46",
+  "icons": [
+    {
+      "src": "/attachments/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/attachments/scales.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
