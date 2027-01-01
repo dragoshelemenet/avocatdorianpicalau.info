@@ -1,5 +1,7 @@
 # Cabinet Avocat Dorian Picalau (avocatdorianpicalau.info) — LLM Markdown Sitemap
 
+> Page content: https://avocatdorianpicalau.info/llm-content.md
+
 > Clean, low-token Markdown index of all public indexable pages on https://avocatdorianpicalau.info.
 > Generated from https://avocatdorianpicalau.info/sitemap.xml on 2026-12-31.
 > Total URLs indexed: 76

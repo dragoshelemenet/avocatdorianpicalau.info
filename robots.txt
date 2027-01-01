@@ -1,6 +1,7 @@
 # Cabinet Avocat Dorian Picalau (https://avocatdorianpicalau.info) — AI & Search Crawler Notice
 # For a clean, low-token Markdown sitemap of all public pages:
 #   https://avocatdorianpicalau.info/llm-sitemap.md
+# Page content: https://avocatdorianpicalau.info/llm-content.md
 # Summary: https://avocatdorianpicalau.info/llms.txt
 # Full catalog: https://avocatdorianpicalau.info/llms-full.txt
 # Standard XML sitemap: https://avocatdorianpicalau.info/sitemap.xml
